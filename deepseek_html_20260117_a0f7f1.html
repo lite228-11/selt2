@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>НЬЮТОН | Курсы ЕГЭ по информатике 2025</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-atom"></i>
+                </div>
+                <div class="logo-text">НЬЮТОН</div>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="#about">О курсе</a></li>
+                    <li><a href="#details">Программа</a></li>
+                    <li><a href="#pricing">Тарифы</a></li>
+                    <li><a href="#curators">Кураторы</a></li>
+                    <li><a href="#reviews">Отзывы</a></li>
+                    <li><a href="#verification">Регистрация</a></li>
+                    <li><a href="reviews.html" class="btn-secondary" style="padding: 6px 15px; font-size: 14px;">Оставить отзыв</a></li>
+                </ul>
+            </nav>
+            
+            <div class="cart-icon" id="cartIcon">
+                <i class="fas fa-shopping-cart"></i>
+                <div class="cart-count">0</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Модальное окно корзины -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-modal-content">
+            <div class="cart-header">
+                <h3>Корзина</h3>
+                <button class="close-cart" id="closeCart">&times;</button>
+            </div>
+            <div class="cart-body" id="cartItems">
+                <!-- Здесь будут товары -->
+                <div class="cart-empty" id="cartEmpty">
+                    <i class="fas fa-shopping-cart" style="font-size: 40px; margin-bottom: 15px;"></i>
+                    <p>Ваша корзина пуста</p>
+                </div>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Итого:</span>
+                    <span id="cartTotal">0 ₽</span>
+                </div>
+                <div class="cart-actions">
+                    <button class="btn btn-clear" id="clearCart">Очистить корзину</button>
+                    <button class="btn btn-checkout" id="checkout">Оформить заказ</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Уведомление -->
+    <div class="notification" id="notification"></div>
+
+    <!-- Герой секция -->
+    <section class="hero">
+        <div class="container hero-content fade-in">
+            <div class="hero-text">
+                <h1>Профессиональная подготовка к ЕГЭ по информатике 2025</h1>
+                <p>Комплексная программа подготовки к ЕГЭ по информатике от экспертов с опытом работы в ведущих IT-компаниях и вузах России. Гарантированный результат 85+ баллов при полном прохождении курса.</p>
+                <a href="#pricing" class="btn pulse">Выбрать тариф</a>
+                <div style="margin-top: 20px; background-color: rgba(255, 255, 255, 0.2); padding: 15px; border-radius: 10px; display: inline-block;">
+                    <i class="fas fa-graduation-cap"></i> <strong>Бесплатный пробный урок</strong> для новых учеников!
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://edu-modern.ru/assets/images/courses/assets/uploads/programming-1.png" alt="Курс ЕГЭ по информатике">
+            </div>
+        </div>
+    </section>
+
+    <!-- Расширенное описание курса -->
+    <section class="course-details" id="details">
+        <div class="container">
+            <h2 class="section-title">Что входит в программу курса</h2>
+            <div class="details-grid">
+                <div class="detail-card fade-in">
+                    <div class="detail-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Программирование на Python и C++</h3>
+                    <p>Полное освоение языков программирования, используемых в ЕГЭ: от базового синтаксиса до сложных алгоритмов. Разбор всех типов задач на программирование из реальных вариантов ЕГЭ.</p>
+                </div>
+                
+                <div class="detail-card fade-in">
+                    <div class="detail-icon">
+                        <i class="fas fa-sitemap"></i>
+                    </div>
+                    <h3>Алгоритмы и структуры данных</h3>
+                    <p>Изучение основных алгоритмов (поиск, сортировка, рекурсия) и структур данных (массивы, списки, деревья, графы). Практическое применение в решении задач повышенной сложности.</p>
+                </div>
+                
+                <div class="detail-card fade-in">
+                    <div class="detail-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Логика и теория информации</h3>
+                    <p>Освоение логических операций, булевой алгебры, теории информации и систем счисления. Методики быстрого решения логических задач без ошибок.</p>
+                </div>
+                
+                <div class="detail-card fade-in">
+                    <div class="detail-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Анализ данных и базы данных</h3>
+                    <p>Работа с электронными таблицами, базами данных, запросами SQL. Особое внимание уделяется задачам на анализ данных, которые вызывают наибольшие трудности у учеников.</p>
+                </div>
+                
+                <div class="detail-card fade-in">
+                    <div class="detail-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>Компьютерные сети и архитектура</h3>
+                    <p>Изучение основ компьютерных сетей, архитектуры ЭВМ, операционных систем. Подготовка к теоретическим вопросам, которые составляют значительную часть экзамена.</p>
+                </div>
+                
+                <div class="detail-card fade-in">
+                    <div class="detail-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Пробные тестирования и разборы</h3>
+                    <p>Еженедельные пробные тестирования в формате реального ЕГЭ с последующим детальным разбором ошибок. Анализ типичных ошибок и индивидуальные рекомендации.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- О курсе -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">Почему наш курс самый эффективный</h2>
+            <div class="about-content fade-in">
+                <div class="about-text">
+                    <h3>Методика, доказавшая свою эффективность</h3>
+                    <p>Наша методика подготовки к ЕГЭ по информатике разработана на основе анализа результатов 1500+ учеников за последние 3 года. Мы выявили ключевые проблемные места и создали систему, которая позволяет эффективно устранять пробелы в знаниях.</p>
+                    <p>Курс построен по принципу "от простого к сложному": начинаем с базовых понятий и постепенно переходим к решению задач повышенной сложности. Каждая тема включает теоретическую часть, практические задания и контрольное тестирование.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div>Средний прирост баллов у наших учеников: от 35 до 85+</div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div>Более 1000 выпускников успешно поступили в ведущие вузы</div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>Гибкий график обучения: занимайтесь в удобное время</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://edu-modern.ru/assets/images/courses/assets/uploads/about-informatics-1.svg" alt="Информатика">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Наши кураторы -->
+    <section class="curators" id="curators">
+        <div class="container">
+            <h2 class="section-title">Наши эксперты-кураторы</h2>
+            <div class="curators-grid">
+                <div class="curator-card fade-in">
+                    <!-- Заменил фото на более подходящее с видимым лицом -->
+                    <img src="https://img.freepik.com/free-photo/young-bearded-man-with-striped-shirt_273609-5677.jpg?t=st=1768382511~exp=1768386111~hmac=8c01c273399990f40eb0f6327091795cfedb4f9a5c756fe2e51d2191d2be2581&w=1060" alt="Куратор Дмитрий Волков" class="curator-image">
+                    <div class="curator-info">
+                        <h3 class="curator-name">Дмитрий Волков</h3>
+                        <div class="curator-position">Старший куратор, эксперт ЕГЭ</div>
+                        <p>Специализируется на подготовке к сложным задачам по программированию и алгоритмам. Разработал уникальную методику объяснения рекурсивных алгоритмов, которая помогла сотням учеников понять сложные концепции.</p>
+                        <div class="curator-experience">
+                            <h4>Опыт работы:</h4>
+                            <ul class="experience-list">
+                                <li>8 лет преподавания информатики в ведущих школах Москвы</li>
+                                <li>Эксперт ЕГЭ по информатике с 2018 года</li>
+                                <li>Более 300 подготовленных учеников с результатом 90+ баллов</li>
+                                <li>Автор методических пособий по программированию на Python</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="curator-card fade-in">
+                    <img src="https://img.freepik.com/premium-photo/snapshot-product-manager-coordinating-development-efforts-with-crossfunctional-teams_1314467-18476.jpg" alt="Куратор Артём Семёнов" class="curator-image">
+                    <div class="curator-info">
+                        <h3 class="curator-name">Артём Семёнов</h3>
+                        <div class="curator-position">Куратор по алгоритмам и логике</div>
+                        <p>Специалист по решению логических задач и задач на теорию информации. Разработал систему мнемонических правил для запоминания сложных логических конструкций, которая ускоряет обучение в 2 раза.</p>
+                        <div class="curator-experience">
+                            <h4>Опыт работы:</h4>
+                            <ul class="experience-list">
+                                <li>6 лет работы в IT-образовании и корпоративном обучении</li>
+                                <li>Кандидат технических наук, специализация "Информационные системы"</li>
+                                <li>Составитель заданий для всероссийских олимпиад по информатике</li>
+                                <li>Ведущий преподаватель курсов повышения квалификации для учителей</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Тарифы -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2 class="section-title">Тарифы курса</h2>
+            
+            <div class="tariffs">
+                <!-- Базовый тариф -->
+                <div class="tariff fade-in">
+                    <div class="tariff-header">
+                        <div class="tariff-name">Базовый</div>
+                        <div class="tariff-price">34 990 <span>₽</span></div>
+                    </div>
+                    <div class="tariff-body">
+                        <ul class="tariff-features">
+                            <li><i class="fas fa-check"></i> Полный доступ ко всем видеоурокам (150+ часов)</li>
+                            <li><i class="fas fa-check"></i> Практические задания с автоматической проверкой</li>
+                            <li><i class="fas fa-check"></i> Тестирование после каждой темы</li>
+                            <li><i class="fas fa-check"></i> Чат с участниками курса</li>
+                            <li><i class="fas fa-times"></i> Индивидуальная поддержка куратора</li>
+                            <li><i class="fas fa-times"></i> Персональные консультации</li>
+                        </ul>
+                        <button class="btn add-to-cart" data-name="Базовый тариф" data-price="34990">Добавить в корзину</button>
+                    </div>
+                </div>
+                
+                <!-- Стандартный тариф -->
+                <div class="tariff tariff-popular fade-in">
+                    <div class="popular-badge">ПОПУЛЯРНЫЙ</div>
+                    <div class="tariff-header">
+                        <div class="tariff-name">Стандартный</div>
+                        <div class="tariff-price">44 990 <span>₽</span></div>
+                    </div>
+                    <div class="tariff-body">
+                        <ul class="tariff-features">
+                            <li><i class="fas fa-check"></i> Всё из тарифа "Базовый"</li>
+                            <li><i class="fas fa-check"></i> Проверка домашних заданий преподавателем</li>
+                            <li><i class="fas fa-check"></i> Разбор ошибок с обратной связью</li>
+                            <li><i class="fas fa-check"></i> 6 индивидуальных консультаций</li>
+                            <li><i class="fas fa-check"></i> Доступ к закрытым вебинарам</li>
+                            <li><i class="fas fa-times"></i> Еженедельные персональные планы</li>
+                        </ul>
+                        <button class="btn add-to-cart" data-name="Стандартный тариф" data-price="44990">Добавить в корзину</button>
+                    </div>
+                </div>
+                
+                <!-- Премиум тариф -->
+                <div class="tariff fade-in">
+                    <div class="tariff-header">
+                        <div class="tariff-name">Премиум</div>
+                        <div class="tariff-price">54 990 <span>₽</span></div>
+                    </div>
+                    <div class="tariff-body">
+                        <ul class="tariff-features">
+                            <li><i class="fas fa-check"></i> Всё из тарифа "Стандартный"</li>
+                            <li><i class="fas fa-check"></i> Персональный куратор на весь период обучения</li>
+                            <li><i class="fas fa-check"></i> Индивидуальный учебный план</li>
+                            <li><i class="fas fa-check"></i> Неограниченные консультации</li>
+                            <li><i class="fas fa-check"></i> Моделирование экзамена с экспертом</li>
+                            <li><i class="fas fa-check"></i> Гарантия результата 85+ баллов</li>
+                        </ul>
+                        <button class="btn add-to-cart" data-name="Премиум тариф" data-price="54990">Добавить в корзину</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы на главной -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <h2 class="section-title">Более 1000 положительных отзывов</h2>
+            <div class="reviews-slider">
+                <!-- Отзыв 1 -->
+                <div class="review">
+                    <div class="review-header">
+                        <div class="review-avatar">АК</div>
+                        <div>
+                            <div class="review-name">Алексей Ковалёв</div>
+                            <div class="review-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-text">
+                        "Курс просто потрясающий! Благодаря премиум тарифу и поддержке куратора смог поднять свой уровень с 60 до 94 баллов. Особенно полезными были индивидуальные консультации и разбор сложных заданий."
+                    </div>
+                </div>
+                
+                <!-- Отзыв 2 -->
+                <div class="review">
+                    <div class="review-header">
+                        <div class="review-avatar">МС</div>
+                        <div>
+                            <div class="review-name">Мария Семёнова</div>
+                            <div class="review-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-text">
+                        "Занималась по стандартному тарифу. Очень понравилась структура курса и качество видеоуроков. Преподаватели объясняют сложные темы простым языком. Сдала ЕГЭ на 89 баллов и поступила в МГТУ им. Баумана!"
+                    </div>
+                </div>
+                
+                <!-- Отзыв 3 -->
+                <div class="review">
+                    <div class="review-header">
+                        <div class="review-avatar">ДИ</div>
+                        <div>
+                            <div class="review-name">Дмитрий Иванов</div>
+                            <div class="review-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-text">
+                        "Выбрал базовый тариф, так как уже имел хорошую базу. Курс помог систематизировать знания и заполнить пробелы. Особенно полезными оказались практические задания по программированию. Результат - 82 балла."
+                    </div>
+                </div>
+                
+                <!-- Отзыв 4 -->
+                <div class="review">
+                    <div class="review-header">
+                        <div class="review-avatar">ЕП</div>
+                        <div>
+                            <div class="review-name">Елена Петрова</div>
+                            <div class="review-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-text">
+                        "Куратор в премиум тарифе - это невероятно! Всегда отвечала на вопросы, помогала с трудными темами и мотивировала не сдаваться. Благодаря этому курсу сдала информатику на 96 баллов! Рекомендую всем!"
+                    </div>
+                </div>
+                
+                <!-- Отзыв 5 -->
+                <div class="review">
+                    <div class="review-header">
+                        <div class="review-avatar">СВ</div>
+                        <div>
+                            <div class="review-name">Сергей Васильев</div>
+                            <div class="review-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-text">
+                        "Отличный курс! Материал подается структурированно и понятно. Особенно понравились практические задания и разбор реальных вариантов ЕГЭ. Результат превзошел ожидания - 91 балл!"
+                    </div>
+                </div>
+                
+                <!-- Отзыв 6 -->
+                <div class="review">
+                    <div class="review-header">
+                        <div class="review-avatar">АН</div>
+                        <div>
+                            <div class="review-name">Анна Новикова</div>
+                            <div class="review-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-text">
+                        "Приобрела курс и не пожалела! Купила премиум тариф за 54 990 рублей. Качество обучения на высшем уровне, куратор всегда на связи. Набрала 87 баллов!"
+                    </div>
+                </div>
+                
+                <!-- Отзыв 7 -->
+                <div class="review">
+                    <div class="review-header">
+                        <div class="review-avatar">ПК</div>
+                        <div>
+                            <div class="review-name">Павел Кузнецов</div>
+                            <div class="review-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-text">
+                        "Очень доволен покупкой! Цена полностью соответствует качеству контента. Преподаватели - настоящие профессионалы. С нуля подготовился к ЕГЭ и сдал на 78 баллов."
+                    </div>
+                </div>
+                
+                <!-- Отзыв 8 -->
+                <div class="review">
+                    <div class="review-header">
+                        <div class="review-avatar">ОЛ</div>
+                        <div>
+                            <div class="review-name">Ольга Лебедева</div>
+                            <div class="review-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-text">
+                        "Курс превзошел все ожидания! Особенно понравились практические занятия и обратная связь от преподавателей. Результат - 93 балла!"
+                    </div>
+                </div>
+            </div>
+            
+            <div class="reviews-link">
+                <a href="reviews.html" class="btn btn-secondary">Оставить свой отзыв и посмотреть больше отзывов</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Верификация -->
+    <section class="verification" id="verification">
+        <div class="container">
+            <h2>Начните обучение сегодня!</h2>
+            <p>Зарегистрируйтесь на нашем сайте, чтобы получить бесплатный пробный урок и доступ к демо-материалам курса.</p>
+            
+            <div class="verification-form">
+                <input type="email" class="form-input" placeholder="Введите ваш email" id="userEmail">
+                <button class="btn" id="registerBtn">Зарегистрироваться</button>
+            </div>
+            
+            <p style="margin-top: 20px; font-size: 16px;">После регистрации вам на почту придёт письмо с подтверждением и дальнейшими инструкциями.</p>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>НЬЮТОН</h3>
+                    <p>Онлайн-школа подготовки к ЕГЭ по информатике. Мы помогаем ученикам достигать максимальных результатов на экзамене.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-envelope"></i> info@newton-ege.ru</li>
+                        <li><i class="fas fa-phone"></i> +7 (912) 618-32-20</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Нижний Тагил, ул. Газетная, 45а</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Быстрые ссылки</h3>
+                    <ul class="footer-links">
+                        <li><a href="#about"><i class="fas fa-book"></i> О курсе</a></li>
+                        <li><a href="#details"><i class="fas fa-list-alt"></i> Программа</a></li>
+                        <li><a href="#pricing"><i class="fas fa-tags"></i> Тарифы</a></li>
+                        <li><a href="#curators"><i class="fas fa-user-tie"></i> Кураторы</a></li>
+                        <li><a href="#reviews"><i class="fas fa-comments"></i> Отзывы</a></li>
+                        <li><a href="#verification"><i class="fas fa-user-plus"></i> Регистрация</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2024-2025 НЬЮТОН. Все права защищены.<br>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>

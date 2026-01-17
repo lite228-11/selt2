@@ -1,0 +1,14 @@
+
+## Технологии
+
+- HTML5
+- CSS3 (Flexbox, Grid, CSS Variables)
+- JavaScript (ES6+)
+- Font Awesome иконки
+- Адаптивный дизайн
+
+## Установка и запуск
+
+1. Склонируйте репозиторий:
+```bash
+git clone https://github.com/ваш-username/newton-ege-course.git

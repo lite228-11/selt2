@@ -1,0 +1,13 @@
+
+## Как загрузить на GitHub:
+
+1. Создайте новую папку `newton-ege-course`
+2. Создайте структуру файлов как показано выше
+3. Загрузите файлы в репозиторий GitHub:
+   ```bash
+   git init
+   git add .
+   git commit -m "Initial commit: НЬЮТОН - Курсы ЕГЭ по информатике 2025"
+   git branch -M main
+   git remote add origin https://github.com/ваш-username/newton-ege-course.git
+   git push -u origin main
